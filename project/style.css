@@ -1,0 +1,106 @@
+body {
+  background-color: #121212;
+  height: 100vh;
+  margin: 0;
+  color: #b3b3b3;
+  font-family: 'Circular', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.music-container {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.title {
+  color: #fff;
+  font-size: 1rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 2em;
+}
+
+.cover-image {
+  width: 100%;
+  aspect-ratio: 1/1;
+  border-radius: 4px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+}
+
+.song-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 2em 0;
+}
+
+.song-title {
+  color: #fff;
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.band-name {
+  color: #b3b3b3;
+  margin: 0;
+}
+
+.progress-bar-container {
+  background-color: #4f4f4f;
+  height: 4px;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.progress-fill {
+  background-color: #1ed760;
+  height: 100%;
+  width: var(--progress);
+  border-radius: 2px;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5em;
+}
+
+.btn {
+  background: none;
+  border: none;
+  color: #b3b3b3;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.btn:hover {
+  color: #fff;
+}
+
+.btn-play {
+  color: #fff;
+  font-size: 3.5rem;
+}
+
+.btn-nav, .btn-control {
+  font-size: 1.8rem;
+}
+
+.button-active {
+  color: #1ed760;
+}
+
+.time-box {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8em;
+  margin-top: 0.5em;
+  color: #b3b3b3;
+  font-family: 'Courier New', Courier, monospace;
+  font-variant-numeric: tabular-nums;
+}

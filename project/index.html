@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.2/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="music-container">
+    <h1 id="playlist-title" class="title">DOMA Playlist</h1>
+    
+    <figure class="cover-container">
+        <img id="cover" class="cover-image" alt="Capa do álbum">
+    </figure>
+
+    <audio id="audio"></audio>
+
+    <section class="song-details">
+        <div class="info-text">
+            <h2 id="song-name" class="song-title">Nome da música</h2>
+            <p id="band-name" class="band-name">Nome da banda</p>
+        </div>    
+        <button id="like" class="btn btn-like"><i class="bi bi-heart"></i></button>
+    </section>
+
+    <section class="progress-section">
+        <div id="progress-container" class="progress-bar-container">
+            <div id="current-progress" class="progress-fill"></div>
+        </div>
+        <div class="time-box">
+            <time id="song-time" class="current-time">00:00:00</time>
+            <time id="total-time" class="total-time">00:00:00</time>
+        </div>
+    </section>
+
+    <nav class="controls">
+        <button id="shuffle" class="btn btn-control"><i class="bi bi-shuffle"></i></button>
+        <button id="previous" class="btn btn-nav"><i class="bi bi-skip-start-fill"></i></button>
+        <button id="play" class="btn btn-play"><i class="bi bi-play-circle-fill"></i></button>
+        <button id="next" class="btn btn-nav"><i class="bi bi-skip-end-fill"></i></button>
+        <button id="repeat" class="btn btn-control"><i class="bi bi-repeat"></i></button>
+    </nav>
+</main>
+    <script src="script.js"></script>
+</body>
+</html>
+
